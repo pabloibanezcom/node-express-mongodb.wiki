@@ -1,1 +1,1 @@
-# Welcome to the node-express-mongodb wiki!
+# What is node-express-mongodb?
